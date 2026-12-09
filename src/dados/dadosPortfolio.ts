@@ -401,7 +401,7 @@ export const LISTA_PROJETOS: Projeto[] = [
       "Recharts",
       "APIs BCB & B3",
     ],
-    urlPrincipal: "https://calk-pro.vercel.app",
+    urlPrincipal: "https://calkpro.cassio-cortelini.com.br/simulador",
     rotuloAcaoPrincipal: "Abrir CalkPro",
     urlRepositorio: "https://github.com/RaaaV50/Calk-Pro",
   },
