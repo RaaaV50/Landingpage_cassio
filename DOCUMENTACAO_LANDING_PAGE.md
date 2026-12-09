@@ -211,7 +211,7 @@ Este é o **cérebro de conteúdo** da landing page. Quase todas as alterações
 
 | Constante Exportada | Tipo | O que controla na página |
 | :--- | :--- | :--- |
-| `CONFIGURACAO_GERAL` | Objeto `as const` | Nome completo, iniciais (`C`), título principal (`Desenvolvedor / Front-end & Web`), `subtituloEvolucaoHero` (`Foco em Front-end · evoluindo em Back-end e DevOps`), flag `disponivelParaOportunidades`, selo do topo, localização (`Nova Bassano, RS`), caminho da `fotoPerfil`, texto do Hero, `linkWhatsapp` (`https://wa.link/zb8n40`), `emailContato`, links de redes e textos dos 2 cartões flutuantes de código do Hero (`stackPrincipal` e `<MEPE nota={9.0} /> · top 5 da banca · IFRS`). |
+| `CONFIGURACAO_GERAL` | Objeto `as const` | Nome completo, iniciais (`C`), título principal (`Desenvolvedor / Front-end & Web`), `subtituloEvolucaoHero` (`Foco em Front-end · evoluindo em Back-end e DevOps`), flag `disponivelParaOportunidades`, selo do topo, localização (`Nova Bassano, RS`), caminho da `fotoPerfil`, texto do Hero, `linkWhatsapp` (`https://wa.link/zb8n40`), `emailContato`, `linkLattes` (CNPq), links de redes e textos dos 2 cartões flutuantes de código do Hero (`stackPrincipal` e `<MEPE nota={9.0} /> · top 5 da banca · IFRS`). |
 | `ITENS_NAVEGACAO` | `ItemNavegacao[]` | Lista dos 7 links do menu superior desktop e da gaveta mobile (`01` a `07`). |
 | `ITENS_FAIXA_TECNOLOGIAS` | `string[]` | Palavras que deslizam na faixa dourada horizontal logo abaixo do Hero. |
 | `DADOS_SOBRE` | Objeto `as const` | Subtítulo, título principal, array `paragrafos` com sua apresentação pessoal e rótulo do link do GitHub. |
@@ -222,7 +222,7 @@ Este é o **cérebro de conteúdo** da landing page. Quase todas as alterações
 | `DADOS_EXTENSAO` | `DadosExtensaoCurricular` | Todos os dados oficiais do projeto do IFRS Campus Veranópolis / Instituto Madre Gentília Clivatti (FEV/2026 — DEZ/2026), conclusão com certificado e premiação MEPE (`9.0 / 10` e `Top 5 da Banca`). |
 | `EXPERIENCIAS_PROFISSIONAIS` | `ExperienciaProfissional[]` | Lista de experiências profissionais exibida na seção 05 (iniciando com **Medabil — Sistemas Construtivos S/A** em formato discreto pronto para personalizar cargo, período e tópicos). |
 | `ETAPAS_TRAJETORIA` | `EtapaTrajetoria[]` | As 5 etapas cronológicas da seção 06 (da mais recente para o ponto de partida). |
-| `CANAIS_CONTATO` | `CanalContato[]` | Os 5 canais da barra inferior de contato na seção 07: GitHub, LinkedIn, E-mail, Instagram e WhatsApp. |
+| `CANAIS_CONTATO` | `CanalContato[]` | Os 6 canais da barra inferior de contato na seção 07: GitHub, LinkedIn, Currículo Lattes (CNPq), E-mail, Instagram e WhatsApp. |
 
 ---
 

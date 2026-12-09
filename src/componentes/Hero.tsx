@@ -52,7 +52,7 @@ export function Hero() {
         </p>
 
         {/* Botões principais de navegação */}
-        <div className="flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-7">
+        <div className="flex flex-wrap items-center gap-4 sm:gap-6">
           <a
             href="#projetos"
             className="botao-dourado inline-flex min-h-[48px] items-center justify-center gap-7 px-5 text-xs font-bold tracking-[-0.01em]"
@@ -63,10 +63,20 @@ export function Hero() {
 
           <a
             href="#contato"
-            className="group inline-flex min-h-[44px] items-center justify-center sm:justify-start gap-2.5 text-xs font-bold text-[var(--cor-texto)] transition-colors hover:text-[var(--cor-destaque)]"
+            className="group inline-flex min-h-[44px] items-center justify-center sm:justify-start gap-2 text-xs font-bold text-[var(--cor-texto)] transition-colors hover:text-[var(--cor-destaque)]"
           >
             <span>Vamos conversar</span>
             <ArrowUpRight className="h-4 w-4 text-[var(--cor-destaque)] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+          </a>
+
+          <a
+            href={CONFIGURACAO_GERAL.linkLattes}
+            target="_blank"
+            rel="noreferrer"
+            className="group inline-flex min-h-[44px] items-center justify-center gap-2 border border-[var(--cor-linha)] bg-[var(--cor-superficie)]/70 px-4 font-mono text-[10px] uppercase tracking-[0.06em] text-[var(--cor-texto-suave)] transition-colors hover:border-[var(--cor-destaque)]/60 hover:text-[var(--cor-destaque-clara)]"
+          >
+            <span>Currículo Lattes</span>
+            <ArrowUpRight className="h-3.5 w-3.5 text-[var(--cor-destaque)] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
           </a>
         </div>
       </div>

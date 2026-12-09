@@ -60,7 +60,7 @@ export function SecaoContato() {
             diretamente.
           </p>
 
-          {/* Ações diretas: WhatsApp e Copiar E-mail */}
+          {/* Ações diretas: WhatsApp, Copiar E-mail e Currículo Lattes */}
           <div className="flex flex-wrap items-center gap-3.5">
             <a
               href={CONFIGURACAO_GERAL.linkWhatsapp}
@@ -89,6 +89,16 @@ export function SecaoContato() {
                 </>
               )}
             </button>
+
+            <a
+              href={CONFIGURACAO_GERAL.linkLattes}
+              target="_blank"
+              rel="noreferrer"
+              className="group inline-flex min-h-[48px] items-center justify-center gap-2 border border-[var(--cor-tinta)]/40 bg-transparent px-4 font-mono text-[11px] font-medium text-[var(--cor-tinta)] transition-colors hover:bg-[var(--cor-tinta)] hover:text-[var(--cor-superficie-clara)]"
+            >
+              <span>Currículo Lattes</span>
+              <ArrowUpRight className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+            </a>
           </div>
         </div>
 
@@ -101,8 +111,8 @@ export function SecaoContato() {
         </div>
       </div>
 
-      {/* Grade inferior com todos os 5 canais de contato */}
-      <div className="revelar atraso-1 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-px border-x border-b border-[var(--cor-linha)] bg-[var(--cor-linha)]">
+      {/* Grade inferior com todos os 6 canais e perfis (2 linhas x 3 colunas no desktop) */}
+      <div className="revelar atraso-1 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-px border-x border-b border-[var(--cor-linha)] bg-[var(--cor-linha)]">
         {CANAIS_CONTATO.map((canal) => (
           <a
             key={canal.id}

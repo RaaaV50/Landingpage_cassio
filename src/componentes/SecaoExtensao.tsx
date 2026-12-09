@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
-import { Award, CheckCircle2, Trophy, X, ZoomIn } from "lucide-react";
-import { DADOS_EXTENSAO } from "../dados/dadosPortfolio";
+import { ArrowUpRight, Award, CheckCircle2, Trophy, X, ZoomIn } from "lucide-react";
+import { CONFIGURACAO_GERAL, DADOS_EXTENSAO } from "../dados/dadosPortfolio";
 
 interface ImagemVisualizada {
   caminho: string;
@@ -179,6 +179,16 @@ export function SecaoExtensao() {
                 </span>
               ))}
             </div>
+
+            <a
+              href={CONFIGURACAO_GERAL.linkLattes}
+              target="_blank"
+              rel="noreferrer"
+              className="group mt-6 inline-flex items-center gap-2 border-b border-[var(--cor-destaque)]/60 pb-1.5 font-mono text-[10px] uppercase tracking-[0.06em] text-[var(--cor-texto)] transition-colors hover:text-[var(--cor-destaque-clara)]"
+            >
+              <span>Ver trajetória acadêmica no Currículo Lattes</span>
+              <ArrowUpRight className="h-3.5 w-3.5 text-[var(--cor-destaque)] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+            </a>
           </div>
         </article>
 

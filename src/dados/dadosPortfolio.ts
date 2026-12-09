@@ -39,6 +39,7 @@ export const CONFIGURACAO_GERAL = {
   linkGithub: "https://github.com/RaaaV50",
   linkLinkedin: "https://www.linkedin.com/in/cassio-cortelini",
   linkInstagram: "https://instagram.com/cassiocorte_",
+  linkLattes: "https://busca-cv-lattes.cnpq.br/curriculo/4202832690080697",
   /** Texto dos cartões decorativos de código flutuantes no Hero */
   cartaoCodigoTopoChave: "stackPrincipal",
   cartaoCodigoTopoValor: "['React', 'TS', 'Tailwind']",
@@ -556,7 +557,7 @@ export const ETAPAS_TRAJETORIA: EtapaTrajetoria[] = [
   },
 ];
 
-/** Canais de contato exibidos na grade da seção 07 — Contato */
+/** Canais de contato e perfis exibidos na grade da seção 07 — Contato */
 export const CANAIS_CONTATO: CanalContato[] = [
   {
     id: "github",
@@ -570,6 +571,13 @@ export const CANAIS_CONTATO: CanalContato[] = [
     nome: "LinkedIn",
     identificador: "in/cassio-cortelini",
     url: CONFIGURACAO_GERAL.linkLinkedin,
+    externo: true,
+  },
+  {
+    id: "lattes",
+    nome: "Currículo Lattes",
+    identificador: "CNPq · ID 4202832690080697",
+    url: CONFIGURACAO_GERAL.linkLattes,
     externo: true,
   },
   {
