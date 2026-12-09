@@ -38,8 +38,12 @@ A landing page anterior (HTML, CSS e JavaScript puros — preservada intacta den
 
 ```text
 Landingpage_cassio/
+├── .github/
+│   └── workflows/
+│       └── deploy-pages.yml        # Workflow automático que compila (dist/) e publica no GitHub Pages
 ├── backup-antigo/                  # Cópia completa da versão antiga (HTML, CSS, JS, CNAME e imagens)
 ├── public/
+│   ├── CNAME                       # Copiado para dist/CNAME no build para manter cassio-cortelini.com.br no GitHub Pages
 │   └── imagens/                    # Arquivos estáticos servidos diretamente em "/imagens/..."
 │       ├── fav_icon.jpg            # Ícone exibido na aba do navegador
 │       ├── imagem_perfil.jpg       # Foto circular exibida no Hero
@@ -105,10 +109,17 @@ npm run build
 npm run preview
 ```
 
-### Publicar na Vercel com domínio `cassio-cortelini.com.br`
-1. Faça `git add .`, `git commit` e `git push` para o repositório `RaaaV50/Landingpage_cassio`.
-2. Como o arquivo `vercel.json` já declara `"framework": "vite"`, `"buildCommand": "npm run build"` e `"outputDirectory": "dist"`, a Vercel detecta automaticamente a nova versão em React.
-3. No painel da Vercel em **Settings → Domains**, confirme que `cassio-cortelini.com.br` aponta para este projeto.
+### Publicar no GitHub Pages (domínio `cassio-cortelini.com.br`)
+Como projetos em React + TypeScript precisam ser compilados pelo Vite antes de ir ao ar, o repositório conta com o workflow automático `.github/workflows/deploy-pages.yml` e o arquivo `public/CNAME`:
+
+1. No GitHub, abra **Settings → Pages** do repositório `Landingpage_cassio`.
+2. Em **Build and deployment → Source**, selecione **GitHub Actions** (no lugar de *Deploy from a branch*).
+3. A cada `git push` na branch `main`, o GitHub executa `npm ci` + `npm run build` e publica automaticamente a pasta `dist/` já compilada em `https://cassio-cortelini.com.br`.
+
+### Publicar na Vercel (alternativa)
+1. Importe o repositório `RaaaV50/Landingpage_cassio` na Vercel.
+2. Como o arquivo `vercel.json` já declara `"framework": "vite"`, `"buildCommand": "npm run build"` e `"outputDirectory": "dist"`, a Vercel compila e publica automaticamente.
+3. Caso migre o domínio para a Vercel, basta apontar o DNS de `cassio-cortelini.com.br` em **Settings → Domains**.
 
 ---
 
