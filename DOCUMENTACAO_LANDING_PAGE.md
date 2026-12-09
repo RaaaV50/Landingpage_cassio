@@ -21,7 +21,7 @@ Este documento explica **toda a arquitetura, cada pasta, cada arquivo, cada vari
 
 ## 1. Visão Geral e Stack Utilizada
 
-A landing page anterior (HTML, CSS e JavaScript puros — preservada intacta dentro da pasta `backup-antigo/`) foi migrada para uma aplicação moderna com a mesma stack do seu projeto **CalkPro**, adotando uma identidade editorial minimalista em **Preto Obsidiana (`#0b0b0b`) + Dourado Editorial (`#D3AF37`)**:
+A landing page anterior (HTML, CSS e JavaScript puros — preservada intacta dentro da pasta `backup-antigo/`) foi migrada para uma aplicação moderna com a mesma stack do seu projeto **CalkPro**, com **alternância de tema Claro (padrão: Creme Marfim `#EDE6D6` + Ouro Metálico) e Escuro (Preto Obsidiana `#0b0b0b` + Ouro Metálico)**:
 
 | Tecnologia | Versão / Função | Papel no Projeto |
 | :--- | :--- | :--- |
@@ -61,7 +61,8 @@ Landingpage_cassio/
 │   │   └── dadosPortfolio.ts       # ÚNICO arquivo de conteúdo: textos, links, projetos, tecnologias, experiência e contatos
 │   ├── hooks/
 │   │   ├── useRevelarAoRolar.ts    # Hook que anima blocos suavemente quando entram na tela
-│   │   └── useSecaoAtiva.ts        # Hook que detecta a seção atual e calcula o progresso da rolagem
+│   │   ├── useSecaoAtiva.ts        # Hook que detecta a seção atual e calcula o progresso da rolagem
+│   │   └── useTema.ts              # Hook que alterna Claro (padrão) / Escuro e salva no localStorage
 │   └── componentes/
 │       ├── Cabecalho.tsx           # Menu fixo, barra de progresso, destaque da seção ativa e menu mobile
 │       ├── Hero.tsx                # Primeira dobra pessoal (Front-end & Web, evolução em Back-end, foto orbital e CTAs)
@@ -236,6 +237,15 @@ Substitui o antigo `IntersectionObserver` do `script.js` dentro do ciclo de vida
 - **Variável `prefereMenosMovimento`**: consulta `window.matchMedia("(prefers-reduced-motion: reduce)").matches`. Se ativo, revela tudo na hora sem animação.
 - **Variável `observador`**: instância de `IntersectionObserver` que adiciona `.visivel` assim que `entrada.isIntersecting` for `true` e para de observar o elemento (`unobserve`) para economizar CPU.
 - **Limpeza (`return () => observador.disconnect()`)**: desconecta o observador automaticamente se o componente for desmontado.
+
+### `useTema()` — `src/hooks/useTema.ts`
+Controla a troca entre **Tema Claro (Branco + Ouro Metálico — padrão)** e **Tema Escuro (Preto + Ouro Metálico)**:
+
+- **Tipo `TemaPagina`**: `"claro" | "escuro"`.
+- **Constante `CHAVE_TEMA_STORAGE`**: `"portfolio-cassio-tema"` (chave gravada no `localStorage`).
+- **Estado `tema`**: inicia lendo a preferência salva do visitante (ou `"claro"` na primeira visita).
+- **Efeito (`useEffect`)**: aplica `document.documentElement.dataset.tema = tema`, atualiza `<meta name="theme-color">` (`#ede6d6` no claro, `#0b0b0b` no escuro) e grava a escolha no `localStorage`. Um script curto no `index.html` também lê essa chave antes da primeira renderização para evitar qualquer piscada ao recarregar.
+- **Função `alternarTema()`**: inverte o tema atual ao clicar no botão **Claro / Escuro** no cabeçalho.
 
 ### `useSecaoAtiva()` — `src/hooks/useSecaoAtiva.ts`
 Monitora a rolagem da página e retorna um objeto `ResultadoSecaoAtiva`:

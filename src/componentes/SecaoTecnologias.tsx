@@ -29,8 +29,8 @@ function IconeTecnologia({ tecnologia }: { tecnologia: Tecnologia }) {
     <span
       className={`grid h-11 w-11 shrink-0 place-items-center rounded-lg border transition-transform duration-250 group-hover:-translate-y-0.5 ${
         tecnologia.nivel === "dominio"
-          ? "border-[var(--cor-destaque)]/35 bg-[#1d1a12]"
-          : "border-[var(--cor-linha)] bg-[#1c1b18]"
+          ? "border-[var(--cor-destaque)]/55 bg-[#181611]"
+          : "border-[#2a2721] bg-[#1c1b18]"
       }`}
     >
       {deveUsarImagem ? (
@@ -172,7 +172,7 @@ export function SecaoTecnologias() {
                   className={`px-1.5 py-0.5 text-[9px] ${
                     selecionada
                       ? "bg-[var(--cor-tinta)]/15 text-[var(--cor-tinta)]"
-                      : "bg-white/5 text-[var(--cor-texto-fraco)]"
+                      : "bg-[var(--cor-texto)]/[0.06] text-[var(--cor-texto-fraco)]"
                   }`}
                 >
                   {quantidade}
@@ -211,7 +211,7 @@ export function SecaoTecnologias() {
                     ativo
                       ? opcao.id === "dominio"
                         ? "border-[var(--cor-destaque)] bg-[var(--cor-destaque)]/15 text-[var(--cor-destaque)]"
-                        : "border-[var(--cor-texto)]/60 bg-white/10 text-[var(--cor-texto)]"
+                        : "border-[var(--cor-texto)]/60 bg-[var(--cor-texto)]/10 text-[var(--cor-texto)]"
                       : "border-transparent bg-transparent text-[var(--cor-texto-fraco)] hover:text-[var(--cor-texto)]"
                   }`}
                 >
@@ -261,7 +261,7 @@ export function SecaoTecnologias() {
                 rel="noreferrer"
                 className={`group relative flex flex-col justify-between p-5 sm:p-6 transition-all duration-250 ${
                   ehDominio
-                    ? "bg-[#15130f] hover:bg-[#1c1912]"
+                    ? "bg-[var(--cor-cartao-dominio)] hover:bg-[var(--cor-cartao-dominio-hover)]"
                     : "bg-[var(--cor-fundo)] hover:bg-[var(--cor-superficie)]"
                 }`}
               >

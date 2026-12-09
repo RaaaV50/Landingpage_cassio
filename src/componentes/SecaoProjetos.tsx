@@ -75,7 +75,7 @@ export function SecaoProjetos() {
                     <span
                       className={`inline-flex items-center gap-1.5 px-2.5 py-0.5 text-[9px] ${ehPrincipal
                           ? "border border-[var(--cor-destaque)]/50 bg-[var(--cor-destaque)]/15 text-[var(--cor-destaque-clara)] font-semibold"
-                          : "border border-[var(--cor-linha)] bg-white/5 text-[var(--cor-texto-suave)]"
+                          : "border border-[var(--cor-linha)] bg-[var(--cor-texto)]/[0.05] text-[var(--cor-texto-suave)]"
                         }`}
                     >
                       {ehPrincipal && <Trophy className="h-3 w-3 shrink-0" />}

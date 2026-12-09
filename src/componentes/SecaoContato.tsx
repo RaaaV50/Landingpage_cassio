@@ -66,7 +66,7 @@ export function SecaoContato() {
               href={CONFIGURACAO_GERAL.linkWhatsapp}
               target="_blank"
               rel="noreferrer"
-              className="group inline-flex min-h-[48px] items-center justify-center gap-6 bg-[var(--cor-superficie-clara)] px-5 text-xs font-bold tracking-[-0.01em] text-[var(--cor-tinta)] transition-all duration-250 hover:-translate-y-0.5 hover:bg-[var(--cor-tinta)] hover:text-[var(--cor-superficie-clara)]"
+              className="botao-contato-principal group inline-flex min-h-[48px] items-center justify-center gap-6 px-5 text-xs font-bold tracking-[-0.01em] transition-all duration-250 hover:-translate-y-0.5"
             >
               <span>Chamar no WhatsApp</span>
               <ArrowUpRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />

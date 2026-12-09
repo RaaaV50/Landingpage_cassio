@@ -14,7 +14,7 @@ Versão moderna da minha landing page pessoal em **React 19 + TypeScript + Vite 
 
 ## Principais Recursos
 
-- **Identidade editorial minimalista em Preto (`#0b0b0b`) + Dourado (`#D3AF37`)** com tipografia `Manrope` e `DM Mono`.
+- **Alternância de tema Claro / Escuro (padrão Claro):** Creme Marfim (`#EDE6D6`) + **Ouro Metálico Brilhante** por padrão, com botão no cabeçalho para alternar para Preto Obsidiana (`#0b0b0b`) + Ouro Metálico (preferência salva no `localStorage`).
 - **Seção de Tecnologias interativa:** filtros por categoria e distinção visual entre tecnologias de **Domínio** e **Explorando / Contato**.
 - **Destaque para conquistas reais:** projeto de extensão curricular no **IFRS Campus Veranópolis / Instituto Madre Gentília Clivatti** concluído com certificado e premiado como **Projeto Destaque na MEPE (Nota 9.0/10 · Top 5 da Banca)**.
 - **Seção dedicada de Experiência Profissional:** separa o histórico corporativo da vitrine pessoal no Hero.

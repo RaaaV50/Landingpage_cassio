@@ -192,22 +192,24 @@ export function SecaoExtensao() {
           </div>
         </article>
 
-        {/* Coluna direita: painel claro contrastante com entidade parceira e ficha técnica */}
-        <aside className="revelar atraso-1 flex flex-col justify-between bg-[var(--cor-superficie-clara)] p-6 sm:p-8 text-[var(--cor-tinta)]">
+        {/* Coluna direita: painel contrastante (escuro no tema Claro, marfim no tema Escuro) */}
+        <aside className="revelar atraso-1 flex flex-col justify-between bg-[var(--cor-painel-contraste-fundo)] p-6 sm:p-8 text-[var(--cor-painel-contraste-texto)] transition-colors duration-300">
           <div>
-            <span className="mb-4 inline-flex items-center gap-2 border border-[#8a6512]/35 bg-[#8a6512]/10 px-3 py-1 font-mono text-[10px] font-semibold uppercase tracking-[0.06em] text-[#6e4f0a]">
+            <span className="mb-4 inline-flex items-center gap-2 border border-[var(--cor-painel-contraste-destaque)]/35 bg-[var(--cor-painel-contraste-destaque)]/12 px-3 py-1 font-mono text-[10px] font-semibold uppercase tracking-[0.06em] text-[var(--cor-painel-contraste-destaque)]">
               <CheckCircle2 className="h-3.5 w-3.5" />
               {DADOS_EXTENSAO.statusConclusao}
             </span>
 
-            <h3 className="mb-1 text-[clamp(1.7rem,3vw,2.5rem)] font-bold leading-[1.02] tracking-[-0.06em] text-[var(--cor-tinta)]">
+            <h3 className="mb-1 text-[clamp(1.7rem,3vw,2.5rem)] font-bold leading-[1.02] tracking-[-0.06em] text-[var(--cor-painel-contraste-texto)]">
               Instituto
               <br />
-              <span className="text-[#8a6512]">Madre Gentília Clivatti</span>
+              <span className="text-[var(--cor-painel-contraste-destaque)]">
+                Madre Gentília Clivatti
+              </span>
             </h3>
 
             {/* Moldura do logo do Instituto */}
-            <div className="my-6 flex h-[170px] items-center justify-center border border-dashed border-[#8a6512]/35 bg-[#e7e2d4]/75 p-4">
+            <div className="my-6 flex h-[170px] items-center justify-center border border-dashed border-[var(--cor-painel-contraste-destaque)]/35 bg-[var(--cor-painel-contraste-moldura)] p-4">
               <button
                 type="button"
                 onClick={() =>
@@ -217,7 +219,7 @@ export function SecaoExtensao() {
                   })
                 }
                 aria-label={`Ampliar ${DADOS_EXTENSAO.altLogoMadre}`}
-                className="group relative flex h-[112px] w-[min(88%,320px)] items-center justify-center overflow-hidden border border-[#8a6512]/25 bg-white px-5 py-3 transition-all duration-250 hover:-translate-y-0.5 hover:shadow-lg cursor-pointer"
+                className="group relative flex h-[112px] w-[min(88%,320px)] items-center justify-center overflow-hidden border border-[var(--cor-painel-contraste-destaque)]/25 bg-white px-5 py-3 transition-all duration-250 hover:-translate-y-0.5 hover:shadow-lg cursor-pointer"
               >
                 <img
                   src={DADOS_EXTENSAO.caminhoLogoMadre}
@@ -233,20 +235,20 @@ export function SecaoExtensao() {
           </div>
 
           {/* Ficha técnica numerada */}
-          <ol className="m-0 list-none border-t border-[var(--cor-linha-escura)] p-0">
+          <ol className="m-0 list-none border-t border-[var(--cor-painel-contraste-linha)] p-0">
             {DADOS_EXTENSAO.fichaTecnica.map((item) => (
               <li
                 key={item.numero}
-                className="flex items-start gap-4 border-b border-[var(--cor-linha-escura)] py-3.5"
+                className="flex items-start gap-4 border-b border-[var(--cor-painel-contraste-linha)] py-3.5"
               >
-                <span className="font-mono text-[10px] font-semibold text-[#8a6512] pt-0.5">
+                <span className="font-mono text-[10px] font-semibold text-[var(--cor-painel-contraste-destaque)] pt-0.5">
                   {item.numero}
                 </span>
                 <div className="min-w-0">
-                  <span className="block font-mono text-[9px] uppercase tracking-[0.06em] text-[#5c5b53]">
+                  <span className="block font-mono text-[9px] uppercase tracking-[0.06em] text-[var(--cor-painel-contraste-suave)]">
                     {item.rotulo}
                   </span>
-                  <span className="mt-0.5 block font-mono text-[11px] font-medium uppercase text-[#1f1f1b]">
+                  <span className="mt-0.5 block font-mono text-[11px] font-medium uppercase text-[var(--cor-painel-contraste-texto)]">
                     {item.valor}
                   </span>
                 </div>

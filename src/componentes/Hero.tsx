@@ -100,12 +100,12 @@ export function Hero() {
 
         {/* Círculo principal com a foto de perfil e aro dourado metálico */}
         <div
-          className="absolute top-9 right-5 sm:top-14 sm:right-14 z-10 grid h-[205px] w-[205px] sm:h-[270px] sm:w-[270px] place-items-center overflow-hidden rounded-full border-2 border-[var(--cor-destaque-clara)]/65"
+          className="absolute top-9 right-5 sm:top-14 sm:right-14 z-10 grid h-[205px] w-[205px] sm:h-[270px] sm:w-[270px] place-items-center overflow-hidden rounded-full border-2 border-[var(--cor-destaque)]/75"
           style={{
             background:
               "radial-gradient(circle at 42% 35%, #463718 0, #231c0e 32%, #12110e 72%)",
             boxShadow:
-              "0 0 85px color-mix(in srgb, var(--cor-destaque-clara) 18%, transparent), inset 0 0 45px color-mix(in srgb, var(--cor-destaque-clara) 14%, transparent)",
+              "0 0 85px color-mix(in srgb, var(--cor-destaque) 22%, transparent), inset 0 0 45px color-mix(in srgb, var(--cor-destaque) 14%, transparent)",
           }}
         >
           <img
@@ -119,7 +119,7 @@ export function Hero() {
             className="absolute top-6 right-12 z-20 h-2 w-2 rounded-full bg-[var(--cor-destaque)]"
             style={{
               boxShadow:
-                "0 0 20px 6px color-mix(in srgb, var(--cor-destaque) 42%, transparent)",
+                "0 0 20px 6px color-mix(in srgb, var(--cor-destaque) 45%, transparent)",
             }}
           />
           <span
@@ -130,12 +130,12 @@ export function Hero() {
 
         {/* Cartão de código superior */}
         <div
-          className="cartao-codigo-flutuante absolute top-6 left-0 sm:top-12 sm:left-2 z-20 border border-[var(--cor-linha)] bg-[#151411]/92 px-3.5 py-2.5 sm:px-4 sm:py-3 font-mono text-[9px] sm:text-[10px] leading-[1.6] backdrop-blur-sm"
+          className="cartao-codigo-flutuante absolute top-6 left-0 sm:top-12 sm:left-2 z-20 border border-[var(--cor-linha)] bg-[var(--cor-cartao-flutuante)] px-3.5 py-2.5 sm:px-4 sm:py-3 font-mono text-[9px] sm:text-[10px] leading-[1.6] backdrop-blur-sm"
           style={
             {
               "--rotacao-cartao": "-4deg",
               boxShadow:
-                "10px 10px 0 color-mix(in srgb, var(--cor-destaque) 8%, transparent)",
+                "10px 10px 0 color-mix(in srgb, var(--cor-destaque) 12%, transparent)",
             } as React.CSSProperties
           }
         >
@@ -153,12 +153,12 @@ export function Hero() {
 
         {/* Cartão de código inferior (destaque da premiação MEPE — Top 5) */}
         <div
-          className="cartao-codigo-flutuante-lento absolute right-0 bottom-7 sm:bottom-12 z-20 border border-[var(--cor-destaque)]/35 bg-[#151411]/95 px-3.5 py-2.5 sm:px-4 sm:py-3 font-mono text-[9px] sm:text-[10px] leading-[1.6] backdrop-blur-sm"
+          className="cartao-codigo-flutuante-lento absolute right-0 bottom-7 sm:bottom-12 z-20 border border-[var(--cor-destaque)]/45 bg-[var(--cor-cartao-flutuante)] px-3.5 py-2.5 sm:px-4 sm:py-3 font-mono text-[9px] sm:text-[10px] leading-[1.6] backdrop-blur-sm"
           style={
             {
               "--rotacao-cartao": "3deg",
               boxShadow:
-                "10px 10px 0 color-mix(in srgb, var(--cor-destaque) 9%, transparent)",
+                "10px 10px 0 color-mix(in srgb, var(--cor-destaque) 14%, transparent)",
             } as React.CSSProperties
           }
         >

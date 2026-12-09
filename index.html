@@ -9,7 +9,17 @@
     name="description"
     content="Portfólio de Cassio Cortelini — Desenvolvedor Front-end com React, TypeScript e Tailwind CSS, bancos de dados e evolução em infraestrutura e DevOps."
   />
-  <meta name="theme-color" content="#0b0b0b" />
+  <meta name="theme-color" content="#ede6d6" />
+
+  <!-- Aplica o tema salvo antes da primeira pintura para evitar piscar na tela -->
+  <script>
+    try {
+      const temaSalvo = localStorage.getItem("portfolio-cassio-tema");
+      if (temaSalvo === "escuro") {
+        document.documentElement.dataset.tema = "escuro";
+      }
+    } catch (_) {}
+  </script>
 
   <!-- Open Graph para compartilhamento em redes sociais e WhatsApp -->
   <meta property="og:type" content="website" />
