@@ -30,7 +30,7 @@ export const CONFIGURACAO_GERAL = {
   disponivelParaOportunidades: true,
   textoSeloStatus: "Disponível para oportunidades",
   localizacao: "Nova Bassano, RS",
-  fotoPerfil: "/imagens/imagem_perfil.jpg",
+  fotoPerfil: "./imagens/imagem_perfil.jpg",
   textoIntroHero:
     "Olá, eu sou o Cassio! Construo interfaces modernas com React, TypeScript e Tailwind CSS, trabalho com bancos de dados relacionais e sigo evoluindo em back-end para transformar ideias em projetos reais.",
   /** Link centralizado do WhatsApp (usado nos botões de contato) */
@@ -449,9 +449,9 @@ export const DADOS_EXTENSAO: DadosExtensaoCurricular = {
   tituloRelato: "Impacto real e aprendizado prático",
   relatoExperiencia:
     "Este é o projeto que mais representa minha trajetória até aqui: uniu propósito social, trabalho colaborativo e entrega real certificada. Nele, aprofundei minha visão de sistema de ponta a ponta e tive meu primeiro contato prático com Python e o framework Django aplicados a uma necessidade concreta da comunidade.",
-  caminhoLogoIfrs: "/imagens/logo_campus_ifrs.jpg",
+  caminhoLogoIfrs: "./imagens/logo_campus_ifrs.jpg",
   altLogoIfrs: "Logo do IFRS Campus Veranópolis",
-  caminhoLogoMadre: "/imagens/logo_madre.png",
+  caminhoLogoMadre: "./imagens/logo_madre.png",
   altLogoMadre: "Logo do Instituto Madre Gentília Clivatti",
   tagsTecnologias: [
     "Python",
